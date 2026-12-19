@@ -33,6 +33,16 @@ jobs:
       - name: Construir APK
         run: gradle assembleDebug
 
+      - name: Revisar firma del APK
+        run: |
+          APK="app/build/outputs/apk/debug/app-debug.apk"
+          "$ANDROID_HOME/build-tools/35.0.0/apksigner" verify --verbose --print-certs "$APK"
+
+      - name: Revisar permisos del APK
+        run: |
+          APK="app/build/outputs/apk/debug/app-debug.apk"
+          "$ANDROID_HOME/build-tools/35.0.0/aapt" dump permissions "$APK"
+
       - name: Guardar APK
         uses: actions/upload-artifact@v4
         with:
