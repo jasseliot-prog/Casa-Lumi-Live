@@ -1,3 +1,4 @@
+
 <?xml version="1.0" encoding="utf-8"?>
 
 <FrameLayout
@@ -18,48 +19,103 @@
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="✦ CASA-LUMI ✦"
+            android:text="✦ CASA-LUMI LIVE ✦"
             android:textColor="#E7C8FF"
-            android:textSize="18sp"
+            android:textSize="16sp"
             android:textStyle="bold"
+            android:gravity="center"/>
+
+        <TextView
+            android:id="@+id/widget_hora"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="00:00"
+            android:textColor="#FFFFFF"
+            android:textSize="25sp"
             android:gravity="center"
-            android:padding="5dp"/>
+            android:paddingTop="5dp"/>
 
         <View
             android:layout_width="match_parent"
             android:layout_height="1dp"
             android:background="#A66BCE"/>
 
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:layout_marginTop="10dp"
+            android:background="#38234D">
+
+            <TextView
+                android:id="@+id/widget_lumi"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:text="🌙\nLUMI"
+                android:textColor="#E7C8FF"
+                android:textSize="30sp"
+                android:gravity="center"
+                android:textStyle="bold"/>
+
+        </FrameLayout>
+
         <TextView
             android:id="@+id/widget_habitacion"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Lumi está en casa"
+            android:text="En casa"
             android:textColor="#FFFFFF"
-            android:textSize="23sp"
+            android:textSize="19sp"
             android:textStyle="bold"
             android:gravity="center"
-            android:paddingTop="18dp"/>
+            android:paddingTop="10dp"/>
 
         <TextView
             android:id="@+id/widget_actividad"
             android:layout_width="match_parent"
-            android:layout_height="0dp"
-            android:layout_weight="1"
+            android:layout_height="wrap_content"
             android:text="Disfrutando de su hogar 💜"
             android:textColor="#E7D8F5"
-            android:textSize="16sp"
+            android:textSize="14sp"
             android:gravity="center"
-            android:padding="10dp"/>
+            android:padding="5dp"/>
+
+        <TextView
+            android:id="@+id/widget_emocion"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Emoción: tranquila"
+            android:textColor="#D9B5F5"
+            android:textSize="12sp"
+            android:gravity="center"/>
+
+        <TextView
+            android:id="@+id/widget_vestuario"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Vestuario: ..."
+            android:textColor="#D9B5F5"
+            android:textSize="12sp"
+            android:gravity="center"/>
+
+        <TextView
+            android:id="@+id/widget_siguiente"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Próxima actividad: ..."
+            android:textColor="#C99BEA"
+            android:textSize="12sp"
+            android:gravity="center"
+            android:paddingTop="5dp"/>
 
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:text="✧ Siempre contigo ✧"
             android:textColor="#C99BEA"
-            android:textSize="12sp"
+            android:textSize="11sp"
             android:gravity="center"
-            android:padding="5dp"/>
+            android:paddingTop="7dp"/>
 
     </LinearLayout>
 
