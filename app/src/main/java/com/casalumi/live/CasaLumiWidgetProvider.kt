@@ -1,20 +1,29 @@
-
 package com.casalumi.live
 
 import android.app.PendingIntent
 import android.appwidget.AppWidgetManager
 import android.appwidget.AppWidgetProvider
+import android.content.ComponentName
 import android.content.Context
 import android.content.Intent
 import android.widget.RemoteViews
+import java.text.SimpleDateFormat
+import java.util.Date
+import java.util.Locale
 
 class CasaLumiWidgetProvider : AppWidgetProvider() {
 
     companion object {
         const val PREFS = "casa_lumi_widget"
+
         const val HABITACION = "habitacion"
         const val ACTIVIDAD = "actividad"
         const val EMOCION = "emocion"
+        const val VESTUARIO = "vestuario"
+        const val SIGUIENTE = "siguiente"
+
+        const val ACCION_ACTUALIZAR =
+            "com.casalumi.live.ACTUALIZAR"
     }
 
     override fun onUpdate(
@@ -31,10 +40,11 @@ class CasaLumiWidgetProvider : AppWidgetProvider() {
     ) {
         super.onReceive(context, intent)
 
-        if (intent.action == "com.casalumi.live.ACTUALIZAR") {
+        if (intent.action == ACCION_ACTUALIZAR) {
             val manager = AppWidgetManager.getInstance(context)
+
             val ids = manager.getAppWidgetIds(
-                android.content.ComponentName(
+                ComponentName(
                     context,
                     CasaLumiWidgetProvider::class.java
                 )
@@ -61,17 +71,37 @@ class CasaLumiWidgetProvider : AppWidgetProvider() {
 
         val actividad = preferencias.getString(
             ACTIVIDAD,
-            "Lumi está disfrutando de su hogar 💜"
-        ) ?: "Lumi está en casa 💜"
+            "Disfrutando de su hogar 💜"
+        ) ?: "Disfrutando de su hogar 💜"
 
         val emocion = preferencias.getString(
             EMOCION,
             "Tranquila"
         ) ?: "Tranquila"
 
+        val vestuario = preferencias.getString(
+            VESTUARIO,
+            "Sin información"
+        ) ?: "Sin información"
+
+        val siguiente = preferencias.getString(
+            SIGUIENTE,
+            "Por definir"
+        ) ?: "Por definir"
+
+        val hora = SimpleDateFormat(
+            "HH:mm",
+            Locale.getDefault()
+        ).format(Date())
+
         val views = RemoteViews(
             context.packageName,
             R.layout.widget_casa_lumi
+        )
+
+        views.setTextViewText(
+            R.id.widget_hora,
+            hora
         )
 
         views.setTextViewText(
@@ -81,15 +111,33 @@ class CasaLumiWidgetProvider : AppWidgetProvider() {
 
         views.setTextViewText(
             R.id.widget_actividad,
-            "$actividad\n$emocion"
+            actividad
         )
 
-        val intent = Intent(context, MainActivity::class.java)
+        views.setTextViewText(
+            R.id.widget_emocion,
+            "Emoción: $emocion"
+        )
+
+        views.setTextViewText(
+            R.id.widget_vestuario,
+            "Vestuario: $vestuario"
+        )
+
+        views.setTextViewText(
+            R.id.widget_siguiente,
+            "Próxima actividad: $siguiente"
+        )
+
+        val abrirCasa = Intent(
+            context,
+            MainActivity::class.java
+        )
 
         val pending = PendingIntent.getActivity(
             context,
             id,
-            intent,
+            abrirCasa,
             PendingIntent.FLAG_UPDATE_CURRENT or
                 PendingIntent.FLAG_IMMUTABLE
         )
