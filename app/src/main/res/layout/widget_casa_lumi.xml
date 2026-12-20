@@ -1,47 +1,66 @@
 <?xml version="1.0" encoding="utf-8"?>
-<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
     android:id="@+id/widget_contenedor"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="#160B25"
-    android:padding="12dp">
+    android:padding="5dp">
 
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="match_parent"
         android:orientation="vertical"
-        android:gravity="center"
         android:background="#28163D"
-        android:padding="16dp">
+        android:padding="12dp">
 
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="CASA-LUMI"
-            android:textColor="#E2CFFF"
-            android:textSize="20sp"
+            android:text="✦ CASA-LUMI ✦"
+            android:textColor="#E7C8FF"
+            android:textSize="18sp"
             android:textStyle="bold"
-            android:gravity="center" />
+            android:gravity="center"
+            android:padding="5dp"/>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#A66BCE"/>
 
         <TextView
             android:id="@+id/widget_habitacion"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="20dp"
-            android:text="En casa"
+            android:text="Lumi está en casa"
             android:textColor="#FFFFFF"
-            android:textSize="24sp"
-            android:gravity="center" />
+            android:textSize="23sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:paddingTop="18dp"/>
 
         <TextView
             android:id="@+id/widget_actividad"
             android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="12dp"
-            android:text="Lumi está preparando su hogar"
-            android:textColor="#E2CFFF"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:text="Disfrutando de su hogar 💜"
+            android:textColor="#E7D8F5"
             android:textSize="16sp"
-            android:gravity="center" />
+            android:gravity="center"
+            android:padding="10dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="✧ Siempre contigo ✧"
+            android:textColor="#C99BEA"
+            android:textSize="12sp"
+            android:gravity="center"
+            android:padding="5dp"/>
 
     </LinearLayout>
+
 </FrameLayout>
