@@ -1,0 +1,68 @@
+{
+  "project_info": {
+    "project_number": "1095622759655",
+    "project_id": "casa-lumi-e61dc",
+    "storage_bucket": "casa-lumi-e61dc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1095622759655:android:cf09150770175b6755be42",
+        "android_client_info": {
+          "package_name": "com.casalumi.live"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1095622759655-7t96mbgqg6i38dvnddv0457hjah13tgd.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCSlRVXL2C5Y-_9cWelq3lrRuEA99DkbIk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1095622759655-7t96mbgqg6i38dvnddv0457hjah13tgd.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1095622759655:android:9c5063a4b3dde3f155be42",
+        "android_client_info": {
+          "package_name": "com.casalumi.widget"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1095622759655-7t96mbgqg6i38dvnddv0457hjah13tgd.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCSlRVXL2C5Y-_9cWelq3lrRuEA99DkbIk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1095622759655-7t96mbgqg6i38dvnddv0457hjah13tgd.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
