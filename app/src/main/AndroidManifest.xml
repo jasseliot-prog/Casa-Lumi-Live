@@ -26,7 +26,6 @@
                 <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
                 <action android:name="com.casalumi.live.ACTUALIZAR" />
             </intent-filter>
-
             <meta-data
                 android:name="android.appwidget.provider"
                 android:resource="@xml/casa_lumi_widget_info" />
@@ -44,7 +43,7 @@
 
             <meta-data
                 android:name="android.service.wallpaper"
-                android:resource="@xml/lumi_wallpaper" />
+                android:resource="@xml/wallpaper" />
         </service>
 
     </application>
